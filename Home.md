@@ -10,3 +10,4 @@ Based on [SELECT2](https://select2.org) (The jQuery replacement for select boxes
 2. [Usage](https://github.com/koss-shtukert/laravel-nova-select2-auto-complete/wiki/Usage)
 3. [Multiple Selection](https://github.com/koss-shtukert/laravel-nova-select2-auto-complete/wiki/Multiple-Selection)
 4. [Google Analytics](https://github.com/koss-shtukert/laravel-nova-select2-auto-complete/wiki/Google-Analytics)
+5. [MorphToMany relationship](https://github.com/koss-shtukert/laravel-nova-select2-auto-complete/wiki/MorphToMany-relationship)
