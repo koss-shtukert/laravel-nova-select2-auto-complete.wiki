@@ -7,3 +7,4 @@ Provides a capability of auto-completed searching for results inside a select in
 Based on [SELECT2](https://select2.org) (The jQuery replacement for select boxes)
 ***
 1. [Installation](https://github.com/koss-shtukert/laravel-nova-select2-auto-complete/wiki/Install)
+2. [Usage](https://github.com/koss-shtukert/laravel-nova-select2-auto-complete/wiki/Usage)
