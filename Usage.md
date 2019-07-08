@@ -59,26 +59,38 @@ class Category extends Resource
          return [
              ID::make()->sortable(),
  
-             Select2::make('Parent category', 'category_id')
-                 ->sortable()
-                 ->options($categories)
-                 /**
-                  * Documentation
-                  * https://select2.org/configuration/options-api
-                  */
-                 ->configuration([
-                     'placeholder'             => __('Choose an option'),
-                     'allowClear'              => true,
-                     'minimumResultsForSearch' => 1
-                 ])
-                 /**
-                  * Show as link to resource on Index and Detail page
-                  *    
-                  * @param null|string 
-                  * Default: null
-                  * Which Model it should be linked as Resource
-                  */
-                 ->showAsLink(self::$model),
+            Select2::make('Members', 'members')
+                ->sortable()
+                /**
+                 * Set the options for the select menu.
+                 */
+                ->options($users)
+                /**
+                 * Display values using their corresponding specified labels.
+                 */
+                ->displayUsingLabels()
+                /**
+                 * Set the callback used to determine if the field is readonly.
+                 */
+                ->readonly()
+                /**
+                 * Show the selected field like a link to resource
+                 */
+                ->showAsLink()
+                /**
+                 * Disable GA, by default GA was enabled
+                 */
+                ->disableGoogleAnalytics()
+                /**
+                 * Documentation
+                 * https://select2.org/configuration/options-api
+                 */
+                ->configuration([
+                    'placeholder'             => __('Choose an option'),
+                    'allowClear'              => true,
+                    'minimumResultsForSearch' => 1,
+                    'multiple'                => false,
+                ]),
  
              Text::make('Name')
                  ->sortable()
