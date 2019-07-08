@@ -8,3 +8,4 @@ Based on [SELECT2](https://select2.org) (The jQuery replacement for select boxes
 ***
 1. [Installation](https://github.com/koss-shtukert/laravel-nova-select2-auto-complete/wiki/Install)
 2. [Usage](https://github.com/koss-shtukert/laravel-nova-select2-auto-complete/wiki/Usage)
+3. [Multiple Selection](https://github.com/koss-shtukert/laravel-nova-select2-auto-complete/wiki/Multiple-Selection)
