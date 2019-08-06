@@ -83,7 +83,7 @@ class Category extends Resource
                 /**
                  * Set the default value
                  */
-                ->default()
+                ->default(array|value|null)
                 /**
                  * Documentation
                  * https://select2.org/configuration/options-api
