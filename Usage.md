@@ -53,8 +53,7 @@ class Category extends Resource
       */
      public function fields(Request $request)
      {
-         $resourceId = $request->route()->parameter('resourceId');
-         $categories = app(self::$model)->where('id', '!=', $resourceId)->pluck('name', 'id');
+         $users = User::get()->pluck('name', 'id');
  
          return [
              ID::make()->sortable(),
@@ -81,6 +80,10 @@ class Category extends Resource
                  * Disable GA, by default GA was enabled
                  */
                 ->disableGoogleAnalytics()
+                /**
+                 * Set the default value
+                 */
+                ->default()
                 /**
                  * Documentation
                  * https://select2.org/configuration/options-api
