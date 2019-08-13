@@ -77,10 +77,6 @@ class Category extends Resource
                  */
                 ->showAsLink()
                 /**
-                 * Disable GA, by default GA was enabled
-                 */
-                ->disableGoogleAnalytics()
-                /**
                  * Set the default value
                  */
                 ->default(array|value|null)
