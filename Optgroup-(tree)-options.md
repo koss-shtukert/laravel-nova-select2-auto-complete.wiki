@@ -1,4 +1,4 @@
-Options method automatically detect optgroup, you must pass in options array **children** key like an array options.
+Options method automatically detect optgroup, you must pass in options array value like an array options and the key will be text on your optgroup
 
 ```php
 <?php namespace App\Nova;
@@ -52,21 +52,15 @@ class Category extends Resource
      public function fields(Request $request)
      {
          $users = [
-            [
-                'text'     => 'Group 1',
-                'children' => [
-                    1 => 'User 1',
-                    2 => 'User 2',
-                    3 => 'User 3',
-                ]
+            'Group 1' => [
+                1 => 'User 1',
+                2 => 'User 2',
+                3 => 'User 3'
             ],
-            [
-                'text'     => 'Group 2',
-                'children' => [
-                    4 => 'User 4',
-                    5 => 'User 5',
-                    6 => 'User 6',
-                ]
+            'Group 2' => [
+                4 => 'User 4',
+                5 => 'User 5',
+                6 => 'User 6'
             ],
         ];
  
@@ -78,7 +72,7 @@ class Category extends Resource
                 /**
                  * Set the options for the select menu.
                  */
-                ->options($users, true)
+                ->options($users)
                 /**
                  * Display values using their corresponding specified labels.
                  */
